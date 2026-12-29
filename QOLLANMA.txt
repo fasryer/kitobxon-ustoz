@@ -1,0 +1,26 @@
+MUTOLAA'GA YO'L KO'RSATUVCHI SAHIFA
+
+1. INTERNETGA BEPUL JOYLASH
+   - github.com da "New repository" bosing, nomini "kitobxon-ustoz" qo'ying, "Public" tanlang, "Create repository" bosing.
+   - Shu papka ichida terminal ochib yozing (HISOBINGIZ o'rniga GitHub'dagi nomingiz):
+
+       git init
+       git add .
+       git commit -m "Kitobxon ustoz sahifasi"
+       git branch -M main
+       git remote add origin https://github.com/HISOBINGIZ/kitobxon-ustoz.git
+       git push -u origin main
+
+   - GitHub'da Settings > Pages > Branch: "main" tanlab, Save bosing.
+   - Bir necha daqiqadan keyin sahifa ochiladi: https://HISOBINGIZ.github.io/kitobxon-ustoz/
+
+2. QR KOD
+   - https://HISOBINGIZ.github.io/kitobxon-ustoz/qr.html ni oching.
+   - "Chop etish" bosing. Chop etish oynasida "Фон" (Background graphics) belgilangan bo'lsin.
+
+3. MATNNI O'ZGARTIRISH
+   - index.html ni Bloknotda ochib, yozuvni o'zgartiring, keyin:
+
+       git add .
+       git commit -m "Matn yangilandi"
+       git push
